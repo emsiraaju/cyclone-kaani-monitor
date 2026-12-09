@@ -1,5 +1,5 @@
 # Cyclone Kaani Monitor
 
-## Faruma font
+## Dhivehi font
 
-The Dhivehi interface uses Faruma through a same-repository font file URL plus a direct raw GitHub fallback.
+The page loads `assets/faruma.woff` locally through `assets/faruma.css`. All Dhivehi/RTL text is assigned the `Faruma` font family.
