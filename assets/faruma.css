@@ -1,0 +1,15 @@
+/* Faruma copied for Dhivehi text on GitHub Pages */
+@font-face {
+  font-family: "Faruma";
+  src: url("https://raw.githubusercontent.com/yaaamin/dhivehi-fonts/main/Faruma.woff2") format("woff2"),
+       url("https://raw.githubusercontent.com/yaaamin/dhivehi-fonts/main/Faruma.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+html[lang="dv"], html[lang="dv"] body,
+html[lang="dv"] body *, body.rtl, body.rtl *,
+[lang="dv"] {
+  font-family: "Faruma", sans-serif !important;
+}
